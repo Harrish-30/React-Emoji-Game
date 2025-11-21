@@ -1,0 +1,24 @@
+/* Write your code here. */
+.bg {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+.emojis-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: linear-gradient(to right, #9796f0, #fbc7d4);
+}
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  width: 550px;
+  padding: 10px;
+  border: 2px solid #ffffff30;
+  border-radius: 10px;
+  box-sizing: content-box;
+  list-style-type:none;
+}

@@ -1,0 +1,27 @@
+/* Write your code here. */
+.play-again-btn {
+  height: 30px;
+  width: 100px;
+  border-radius: 7px;
+  border-width: 0px;
+  background-color: #ffce27;
+}
+.result-card {
+  width: 100%;
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.3);
+  display: flex;
+  justify-content: space-Between;
+  padding: 15px;
+  color: white;
+  border-radius: 10px;
+}
+.result-card-text-part {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.result-image {
+  height: 400px;
+  width: 300px;
+}

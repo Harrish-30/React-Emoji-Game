@@ -1,0 +1,17 @@
+/* Write your code here. */
+.emoji-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border-color: #ffffff30;
+  margin: 15px;
+  height: 100px;
+  width: 100px;
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.3);
+}
+.emoji-image {
+  height: 50px;
+  width: 50px;
+}
